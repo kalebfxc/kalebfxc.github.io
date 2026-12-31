@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kaleb Almeida, desenvolvedor de IA e backend</title>
+<meta name="claude:search" content="Site profissional e portfólio de Kaleb Almeida, desenvolvedor de inteligência artificial e backend em Palmas, Tocantins. Página cinematográfica escura com dourado, cenas animadas em tela cheia, serviços, trabalhos, demonstração interativa de um assistente de IA e contato.">
+<meta name="description" content="Kaleb Almeida desenvolve sistemas com inteligência artificial, APIs, sites e visão computacional. Palmas, Tocantins.">
+<meta name="theme-color" content="#0b0b0e">
+<style>
+@font-face{font-family:Archivo;src:url(assets/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Bodoni;src:url(assets/bodoni.woff2) format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
+:root{--bg:#0b0b0e;--painel:#17171c;--linha:#33323a;--txt:#f4f2f5;--suave:#b3b0ba;--ouro:#efb975;--metal:linear-gradient(100deg,#d99a55,#fbd9a6 45%,#e2a45e);--ease:cubic-bezier(.16,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px;background:var(--bg)}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--txt);font:400 17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{font-weight:800;font-stretch:62%;text-transform:uppercase;line-height:.95;letter-spacing:-.005em;word-spacing:.07em}
+h2{font-size:clamp(46px,7.2vw,104px)}h3{font-size:clamp(34px,4vw,56px)}
+em{display:block;width:fit-content;font:italic 560 .9em/1.12 Bodoni,Georgia,serif;text-transform:none;letter-spacing:-.025em;word-spacing:0;font-variation-settings:'opsz' 24;background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .14em .12em 0;margin-bottom:-.06em}
+p{color:var(--suave)}.gr{font-size:19px;line-height:1.55;max-width:50ch}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:4px}
+.b{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;font-weight:700;text-decoration:none;background:var(--metal);color:#1b130a}
+.b::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.75) 50%,transparent 65%);transform:translateX(-110%)}
+.b:hover::after{transform:translateX(110%);transition:transform .8s var(--ease)}
+.b.l{background:rgba(11,11,14,.45);color:var(--ouro);box-shadow:inset 0 0 0 1px #8d6a40}
+/* cantos de mira, herdados da visão computacional */
+.mira{--c:var(--ouro);--s:22px;background:linear-gradient(var(--c) 0 0) 0 0/var(--s) 2px,linear-gradient(var(--c) 0 0) 0 0/2px var(--s),linear-gradient(var(--c) 0 0) 100% 0/var(--s) 2px,linear-gradient(var(--c) 0 0) 100% 0/2px var(--s),linear-gradient(var(--c) 0 0) 0 100%/var(--s) 2px,linear-gradient(var(--c) 0 0) 0 100%/2px var(--s),linear-gradient(var(--c) 0 0) 100% 100%/var(--s) 2px,linear-gradient(var(--c) 0 0) 100% 100%/2px var(--s);background-repeat:no-repeat}
+/* entradas: só com JavaScript ligado */
+.js .rv{opacity:0;transform:translateY(46px);transition:opacity 1s var(--ease),transform 1.2s var(--ease)}
+.js .rv.v{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+.top{position:fixed;z-index:30;inset:0 0 auto;transition:background .5s,box-shadow .5s}
+.top.f{background:rgba(11,11,14,.8);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 1px var(--linha)}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:70px}
+.top b{font-size:25px;font-weight:800;font-stretch:62%;text-transform:uppercase}
+.top b a{text-decoration:none}
+.top ul{display:flex;gap:6px}
+.top li a{display:flex;align-items:center;min-height:44px;padding:0 16px;text-decoration:none;font-weight:550;color:#d3d0d8;background:linear-gradient(var(--ouro) 0 0) 50% 82%/0 2px no-repeat;transition:background-size .5s var(--ease),color .3s}
+.top li a:hover,.top li a.on{color:#fff;background-size:calc(100% - 32px) 2px}
+#mb{display:none;min-height:44px;padding:0 16px;background:none;border:1px solid #6b5438;color:var(--ouro);font-weight:600}
+@media(max-width:760px){#mb{display:block}
+ .top ul{position:fixed;inset:70px 0 auto;flex-direction:column;gap:0;padding:8px 20px 24px;background:#0b0b0e;border-bottom:1px solid var(--linha);visibility:hidden;opacity:0;transform:translateY(-14px);transition:.35s}
+ .top.ab{background:#0b0b0e}.top.ab ul{visibility:visible;opacity:1;transform:none}
+ .top li a{min-height:58px;padding:0;font-size:30px;font-weight:800;font-stretch:62%;text-transform:uppercase;background:none!important}}
+.barra{position:fixed;z-index:25;inset:auto 0 0;background:rgba(11,11,14,.86);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-top:1px solid #57452f;transform:translateY(102%);visibility:hidden;transition:transform .7s var(--ease),visibility .7s}
+.barra.v{transform:none;visibility:visible}
+.barra .w{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:11px}
+.barra strong{display:block;font-size:22px;font-stretch:62%;font-weight:800;text-transform:uppercase;line-height:1.1}
+.barra span{color:var(--ouro);font-size:15px;line-height:1.3}
+.barra .b{min-height:48px;flex:none}
+@media(max-width:560px){.barra .w>div{display:none}.barra .b{width:100%}}
+
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+.foto{position:absolute;right:0;bottom:0;height:min(97%,1050px);aspect-ratio:1000/1170;transform-origin:60% 40%;will-change:transform}
+.foto img{display:block;width:100%;height:100%;object-fit:cover;filter:brightness(.86) contrast(1.1) saturate(1.05);-webkit-mask:radial-gradient(ellipse 60% 66% at 60% 46%,#000 40%,transparent 100%),linear-gradient(transparent,#000 22%);-webkit-mask-composite:source-in;mask:radial-gradient(ellipse 60% 66% at 60% 46%,#000 40%,transparent 100%),linear-gradient(transparent,#000 22%);mask-composite:intersect}
+.foto .mira{--s:46px;position:absolute;left:30%;top:9%;width:54%;height:56%;translate:var(--dx,0) var(--dy,0);animation:trava 2s .3s cubic-bezier(.7,0,.15,1) backwards}
+@keyframes trava{0%{left:0;top:45%;width:26%;height:24%;opacity:0}15%{opacity:1}45%{left:60%;top:52%;width:34%;height:34%}70%{left:20%;top:1%;width:74%;height:80%}}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+#po{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ht{position:relative;z-index:2;padding-block:110px 70px;will-change:transform}
+h1{font-size:clamp(56px,8.5vw,136px);line-height:.9}
+h1>*{animation:sobe 1.3s var(--ease) backwards}h1 span{display:block}h1 span:nth-child(2){animation-delay:.12s}h1 em{animation-delay:.28s}
+@keyframes sobe{from{opacity:0;transform:translateY(70px);filter:blur(12px)}}
+.ht .gr{margin-block:24px 34px;max-width:42ch;color:#d3d0d8}
+.ac{display:flex;flex-wrap:wrap;gap:12px}
+main{position:relative;z-index:3;background:var(--bg)}
+@media(min-width:861px) and (min-height:640px){.hero{position:sticky;top:0;height:100svh}}
+@media(max-width:860px){.hero{display:block;padding-top:64px}.foto{position:relative;height:auto;width:min(100%,520px);margin-inline:auto;right:auto}.ht{padding-block:0 64px;margin-top:-70px}}
+</style>
+<div class="top" id="top"><nav class="w" aria-label="Principal"><b><a href="#inicio">Kaleb Almeida</a></b><button id="mb" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <ul id="menu"><li><a href="#servicos">Serviços</a></li><li><a href="#trabalhos">Trabalhos</a></li><li><a href="#demo">Demonstração</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#contato">Contato</a></li></ul></nav></div>
+
+<header class="hero" id="inicio">
+  <div class="foto" id="foto"><img src="assets/kaleb.jpg" width="1000" height="1170" alt="Retrato de Kaleb Almeida, de camiseta branca"><div class="mira" id="alvo" aria-hidden="true"></div></div>
+  <canvas id="po" aria-hidden="true"></canvas>
+  <div class="w ht" id="ht">
+    <h1><span>Inteligência</span> <span>artificial que</span> <em>trabalha por você.</em></h1>
+    <p class="gr">Sou o Kaleb, desenvolvedor de IA e backend em Palmas, Tocantins. Transformo documentos, imagens e dados em sistemas que resolvem.</p>
+    <div class="ac"><a class="b" href="https://wa.me/5563999542019?text=Ol%C3%A1%20Kaleb!%20Vi%20seu%20site%20e%20quero%20conversar%20sobre%20um%20projeto.">Conversar no WhatsApp</a><a class="b l" href="#demo">Ver a IA funcionando</a></div>
+  </div>
+</header>
+
+<style>
+.ab1{padding-block:clamp(80px,9.5vw,135px) clamp(40px,4.5vw,64px)}
+.ab1 .gr{margin-top:26px}
+.sv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px clamp(40px,6vw,96px);align-items:center;padding-block:clamp(40px,5.5vw,80px)}
+.sv:nth-of-type(odd) .q{order:2}
+.q{position:relative;aspect-ratio:5/4;overflow:hidden;background:#101014;transition:clip-path 1.5s var(--ease)}
+.js .q{clip-path:inset(18% 14%)}.js .q.v{clip-path:inset(0)}
+.q canvas,.cena canvas{position:absolute;inset:0;width:100%;height:100%}
+.q>.mira{position:absolute;inset:16px;pointer-events:none}
+.sv p{margin-block:20px 22px;max-width:48ch;font-size:18px}
+.sv li{padding:12px 0;border-top:1px solid var(--linha);color:#dcd9e1}
+.jan{position:absolute;inset:0;perspective:1100px;background:radial-gradient(circle at 70% 20%,#4a3623,#101014 62%)}
+.jan>div{position:absolute;background:#1d1d23;box-shadow:0 30px 70px rgba(0,0,0,.6),inset 0 0 0 1px #45434d;transform:rotateY(var(--ry,-20deg)) rotateX(var(--rx,9deg)) translateZ(var(--z,0px))}
+.j1{left:13%;top:16%;width:74%;height:58%;padding:5%;display:flex;flex-direction:column;gap:7%}
+.j1 u{display:flex;gap:5%;height:20%;text-decoration:none}.j1 u i{flex:1;background:#2b2a32}.j1 u i:first-child{background:var(--metal)}
+.j1 s{flex:1;display:flex;align-items:flex-end;gap:3%;text-decoration:none}.j1 s i{flex:1;background:#5a5148;height:calc(var(--h)*1%);transform-origin:bottom;animation:bar 3.4s ease-in-out infinite alternate;animation-delay:calc(var(--h)*-60ms)}.j1 s i:nth-child(3n){background:var(--ouro)}
+@keyframes bar{to{transform:scaleY(.55)}}
+.j2{--z:90px;right:7%;bottom:11%;width:50%;padding:14px 18px;font-size:14px;line-height:1.75;color:#dcd9e1}
+.j2 span{display:flex;justify-content:space-between;gap:10px}.j2 b{color:var(--ouro);font-weight:600}
+@media(max-width:860px){.sv{grid-template-columns:minmax(0,1fr);gap:26px}.sv:nth-of-type(odd) .q{order:0}}
+</style>
+<main>
+<section id="servicos"><div class="w">
+  <div class="ab1"><h2 class="rv">Tudo o que seu projeto <em>precisa para funcionar.</em></h2><p class="gr rv">Quatro frentes que eu desenvolvo, do modelo de IA ao circuito.</p></div>
+  <article class="sv"><div class="q"><canvas data-c="nuvem"></canvas><div class="mira"></div></div><div><h3 class="rv">Uma IA que leu os seus documentos.</h3><p class="rv">Você pergunta em português e recebe a resposta tirada dos seus PDFs e vídeos transcritos.</p><ul class="rv"><li>Agentes especialistas para cada assunto</li><li>Memória das conversas de cada usuário</li><li>Respostas avaliadas automaticamente</li></ul></div></article>
+  <article class="sv"><div class="q"><canvas data-c="rua"></canvas><div class="mira"></div></div><div><h3 class="rv">Câmeras que entendem o que veem.</h3><p class="rv">Visão computacional para reconhecer e localizar objetos em imagens.</p><ul class="rv"><li>Processamento de imagens com OpenCV</li><li>Modelos de deep learning</li><li>Treinamento e avaliação com o dataset COCO</li></ul></div></article>
+  <article class="sv"><div class="q"><div class="jan" aria-hidden="true"><div class="j1"><u><i></i><i></i><i></i></u><s><i style="--h:48"></i><i style="--h:66"></i><i style="--h:82"></i><i style="--h:58"></i><i style="--h:74"></i><i style="--h:100"></i><i style="--h:70"></i><i style="--h:88"></i><i style="--h:94"></i></s></div><div class="j2"><span>GET /clientes <b>200</b></span><span>POST /pedidos <b>201</b></span><span>GET /relatorios <b>200</b></span></div></div><div class="mira"></div></div><div><h3 class="rv">Sites e sistemas sob medida.</h3><p class="rv">Páginas institucionais, painéis de gestão e APIs que ligam seu sistema a outros serviços.</p><ul class="rv"><li>Django, Node.js e React</li><li>PostgreSQL, MySQL e MongoDB</li><li>Integração com modelos de IA</li></ul></div></article>
+  <article class="sv"><div class="q"><canvas data-c="placa"></canvas><div class="mira"></div></div><div><h3 class="rv">Do circuito ao servidor.</h3><p class="rv">Protótipos eletrônicos que coletam dados e conversam com o seu sistema.</p><ul class="rv"><li>Microcontroladores programados em C++</li><li>Eletrônica digital e analógica</li><li>Soluções de IoT</li></ul></div></article>
+</div></section>
+
+<style>
+.cena{position:relative;min-height:min(96svh,900px);display:flex;align-items:flex-end;overflow:hidden;border-top:1px solid #57452f}
+.cena::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(transparent 25%,rgba(11,11,14,.93) 88%),linear-gradient(90deg,rgba(11,11,14,.8),transparent 65%)}
+.cena.d::before{background:linear-gradient(transparent 25%,rgba(11,11,14,.93) 88%),linear-gradient(270deg,rgba(11,11,14,.8),transparent 65%)}
+.cena .w{position:relative;z-index:2;padding-block:120px clamp(80px,9vw,120px)}
+.cena.d .w>*{margin-left:auto;text-align:right}
+.cena h3{font-size:clamp(46px,7vw,100px);max-width:11em}
+.cena .gr{margin-top:20px;color:#d3d0d8}
+.cena .qd{color:var(--ouro);font-weight:600;margin-bottom:14px}
+</style>
+<section id="trabalhos">
+  <div class="w ab1"><h2 class="rv">Onde eu já <em>coloquei em prática.</em></h2></div>
+  <article class="cena"><canvas data-c="colunas" aria-hidden="true"></canvas><div class="w"><p class="qd rv">LIIARES, ESMAT, desde janeiro de 2026</p><h3 class="rv">IA dentro da Justiça.</h3><p class="gr rv">Pesquiso e desenvolvo IA para o Poder Judiciário no primeiro laboratório de inteligência artificial dentro de uma escola de magistratura no Brasil, em parceria com o IAC.</p></div></article>
+  <article class="cena d"><canvas data-c="lotes" aria-hidden="true"></canvas><div class="w"><p class="qd rv">GeoREURB, Redenção, Pará</p><h3 class="rv">A cidade inteira no mapa.</h3><p class="gr rv">Desenvolvimento do sistema de mapas na web para a regularização fundiária do município e treinamento da IA do projeto.</p></div></article>
+  <article class="cena"><canvas data-c="antena" aria-hidden="true"></canvas><div class="w"><p class="qd rv">IAC, abril a dezembro de 2025</p><h3 class="rv">Laboratório 5G, IA e <span style="text-transform:none">IoT</span>.</h3><p class="gr rv">Modelos de linguagem para automatizar tarefas e protótipos em C++ que unem eletrônica digital e analógica a soluções de IoT.</p></div></article>
+</section>
+
+<style>
+#demo{padding-bottom:clamp(80px,10vw,150px);border-top:1px solid #57452f}
+.abas{display:flex;flex-wrap:wrap;gap:4px;padding:5px;border:1px solid #57452f;width:fit-content;max-width:100%}
+.abas button{min-height:50px;padding:10px 20px;border:0;background:none;color:#d3d0d8;font-weight:600;text-align:left;transition:color .3s}
+.abas button:hover{color:var(--ouro)}.abas button[aria-pressed=true]{background:var(--metal);color:#1b130a}
+.pn{margin-top:18px;background-color:var(--painel);padding:clamp(26px,4.4vw,60px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(32px,5vw,80px)}
+.pipe{position:relative;display:grid;gap:24px;padding-left:38px}
+.pipe::before,.pipe::after{content:"";position:absolute;left:6px;top:12px;bottom:34px;width:2px;background:#45434d}
+.pipe::after{background:var(--ouro);transform-origin:top;transform:scaleY(var(--p,1));transition:transform .7s var(--ease)}
+.pipe li{position:relative;transition:opacity .4s}
+.pipe li::before{content:"";position:absolute;z-index:1;left:-38px;top:6px;width:14px;height:14px;rotate:45deg;background:var(--ouro);box-shadow:0 0 0 5px var(--painel);transition:background .3s}
+.pipe li.off{opacity:.5}.pipe li.off::before{background:#5a5860}
+.pipe b{display:block;font-weight:500;font-size:16px;color:var(--suave)}.pipe span{font-size:19px;font-weight:550}
+.off span,.rp.off p{visibility:hidden}
+.rp{display:flex;flex-direction:column;justify-content:center;gap:16px;border-left:1px solid var(--linha);padding-left:clamp(24px,4vw,60px)}
+.rp p{font:italic 500 clamp(30px,3.9vw,56px)/1.14 Bodoni,Georgia,serif;font-variation-settings:'opsz' 24;letter-spacing:-.02em;color:#f9d5a2;min-height:4.56em}
+.rp small,.nota{font-size:15px;color:var(--suave)}.nota{margin-top:16px}
+@media(max-width:860px){.pn{grid-template-columns:minmax(0,1fr)}.rp{border:0;border-top:1px solid var(--linha);padding:28px 0 0}.rp p{min-height:3.5em}.abas{width:100%;flex-direction:column}}
+</style>
+<section id="demo"><div class="w">
+  <div class="ab1"><h2 class="rv">Faça uma pergunta. <em>Veja a IA pensar.</em></h2><p class="gr rv">É assim que funcionam os assistentes que desenvolvo. Escolha uma pergunta e acompanhe cada etapa.</p></div>
+  <div class="abas" id="abas"><button type="button" aria-pressed="true">Qual é o prazo de troca?</button><button type="button" aria-pressed="false">O que decidimos na reunião?</button><button type="button" aria-pressed="false">Quantos pedidos em junho?</button></div>
+  <div class="pn mira" id="pn"><ol class="pipe" id="pipe">
+    <li><b>Escolhe o especialista</b><span>Agente de atendimento</span></li>
+    <li><b>Procura nos documentos</b><span>politica-de-trocas.pdf, página 3</span></li>
+    <li><b>Lembra o contexto</b><span>Cliente comprou há 12 dias</span></li>
+    <li><b>Outra IA confere</b><span>Resposta bate com a fonte</span></li></ol>
+    <div class="rp" id="rp"><small>Resposta</small><p>Você tem até 30 dias para trocar, então ainda restam 18.</p></div></div>
+  <p class="nota">Exemplo ilustrativo, com dados inventados.</p>
+</div></section>
+
+<style>
+#sobre{border-top:1px solid #57452f;padding-bottom:clamp(80px,10vw,150px)}
+.fx{overflow:hidden;padding-block:10px 60px}.fx div{display:flex;gap:.55em;width:max-content;font-size:clamp(50px,8vw,120px);line-height:1;font-weight:800;font-stretch:62%;text-transform:uppercase;white-space:nowrap;color:#2c2b32;will-change:transform}
+.tec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.tec dt{font-weight:700;color:var(--ouro);padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid #6b5438}.tec dd{color:#d3d0d8;line-height:1.75}
+.fo{margin-top:64px}.fo li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 32px;padding-block:20px;border-top:1px solid var(--linha)}
+.fo strong{font-size:clamp(27px,3vw,40px);font-weight:800;font-stretch:62%;text-transform:uppercase;line-height:1.05}
+@media(max-width:860px){.tec{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#contato{position:relative;overflow:hidden;border-top:1px solid #57452f;background:radial-gradient(ellipse 70% 90% at 85% 100%,#6a4825,transparent 70%)}
+#contato .w{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px 64px;align-items:center;padding-block:clamp(90px,12vw,170px)}
+#contato h2{font-size:clamp(54px,8.4vw,124px)}#contato .gr{margin-block:24px 32px}
+.ct{background-color:var(--painel);padding:34px}
+.ct div{padding-block:16px}.ct div+div{border-top:1px solid var(--linha)}
+.ct dt{color:var(--suave);font-size:15px}.ct dd{font-size:20px;font-weight:650;overflow-wrap:anywhere}
+footer{position:relative;z-index:3;background:var(--bg);border-top:1px solid var(--linha);color:var(--suave);font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:26px}
+@media(max-width:860px){#contato .w{grid-template-columns:minmax(0,1fr)}.ct{padding:22px}.ct dd{font-size:18px}}
+</style>
+<section id="sobre">
+  <div class="w ab1"><h2 class="rv">Entre a engenharia <em>e o código.</em></h2><p class="gr rv">Estudo Engenharia Elétrica e Análise e Desenvolvimento de Sistemas ao mesmo tempo. Por isso entendo tanto o circuito quanto o servidor que recebe os dados dele.</p></div>
+  <div class="fx" aria-hidden="true"><div id="fx"><span>Python</span><span>LangChain</span><span>Django</span><span>OpenCV</span><span>React</span><span>Node.js</span><span>C++</span><span>Docker</span><span>PostgreSQL</span><span>MongoDB</span><span>Linux</span></div></div>
+  <div class="w"><dl class="tec rv">
+    <div><dt>Inteligência artificial</dt><dd>RAG, LangChain, multiagentes, embeddings, bancos vetoriais, prompt engineering, LLM-as-a-Judge</dd></div>
+    <div><dt>Visão computacional</dt><dd>OpenCV, deep learning, dataset COCO</dd></div>
+    <div><dt>Desenvolvimento</dt><dd>Python, JavaScript, C++, Ruby, Django, Node.js, React, APIs REST</dd></div>
+    <div><dt>Dados e infraestrutura</dt><dd>PostgreSQL, MySQL, MongoDB, Docker, Linux, Git e GitHub</dd></div></dl>
+  <ul class="fo rv"><li><strong>Engenharia Elétrica</strong><span>Graduação em andamento, Palmas</span></li><li><strong>Análise e Desenvolvimento de Sistemas</strong><span>Graduação em andamento, Palmas</span></li><li><strong>Visão Computacional com Python</strong><span>Udemy, 7,5 horas, março de 2026. <a href="https://ude.my/UC-123f941e-8839-40c8-936c-4890f8b8c349">Ver certificado</a></span></li></ul></div>
+</section>
+<section id="contato"><div class="w">
+  <div><h2 class="rv">Seu projeto <em>começa aqui.</em></h2><p class="gr rv">Pode ser uma ideia, um sistema que já existe ou uma vaga na sua equipe. Escreva em poucas linhas e conversamos sobre o melhor caminho.</p><a class="b" href="https://wa.me/5563999542019?text=Ol%C3%A1%20Kaleb!%20Vi%20seu%20site%20e%20quero%20conversar%20sobre%20um%20projeto.">Conversar no WhatsApp</a></div>
+  <dl class="ct mira"><div><dt>WhatsApp</dt><dd>(63) 99954-2019</dd></div><div><dt>E-mail</dt><dd><a href="mailto:kalebengenharia2023@gmail.com">kalebengenharia2023@gmail.com</a></dd></div><div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/kaleb-almeida-59b3a33a7">Kaleb Almeida</a></dd></div></dl>
+</div></section>
+</main>
+<footer><div class="w"><span>© 2026 Kaleb Almeida, Palmas, Tocantins</span><a href="#inicio">Voltar ao início</a></div></footer>
+<div class="barra" id="barra"><div class="w"><div><strong>Kaleb Almeida</strong><span>IA, visão computacional e sistemas web</span></div><a class="b" href="https://wa.me/5563999542019?text=Ol%C3%A1%20Kaleb!%20Vi%20seu%20site%20e%20quero%20conversar%20sobre%20um%20projeto.">Conversar no WhatsApp</a></div></div>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const lim=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),T=Math.PI*2;
+const sorte=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const ouro=a=>`rgba(243,190,122,${a})`,luz=a=>`rgba(236,232,240,${a})`;
+
+/* ---------- Cenas desenhadas ---------- */
+const C={};
+/* Nuvem de conhecimento: a pergunta encontra os trechos mais próximos */
+C.nuvem=()=>{const r=sorte(7),P=[],ct=[[-.6,.2,.1],[.5,.45,-.3],[.35,-.5,.35],[-.3,-.45,-.4],[.1,.05,.6]],n=()=>(r()+r()+r()-1.5)*.42;
+  for(let i=0;i<520;i++){const c=ct[i%5];P.push([c[0]+n(),c[1]+n(),c[2]+n()])}
+  const viz=i=>P.map((p,j)=>[Math.hypot(p[0]-P[i][0],p[1]-P[i][1],p[2]-P[i][2]),j]).sort((a,b)=>a[0]-b[0]).slice(6,70).filter((_,i)=>i%7===0).map(a=>a[1]);
+  const alv=[0,1,2,3,4].map(i=>[i*5+i,viz(i*5+i)]);
+  return(g,w,h,t,p)=>{g.fillStyle='#101014';g.fillRect(0,0,w,h);const a=t*.13+p*1.6,s=Math.min(w,h)*.52,ca=Math.cos(a),sa=Math.sin(a);
+    const Q=P.map(([x,y,z])=>{const X=x*ca+z*sa,Z=z*ca-x*sa,k=1.9/(2.3+Z);return[w/2+X*s*k,h/2+y*s*k,k]});
+    Q.forEach(([x,y,k])=>{g.fillStyle=luz(lim((k-.42)*1.05,.16,.95));g.beginPath();g.arc(x,y,k*k*2.3,0,T);g.fill()});
+    const f=t/3.6,[q,v]=alv[Math.floor(f)%5],e=lim((f%1)*2.4),fim=lim((1-f%1)*6),[x,y]=Q[q];
+    v.forEach(j=>{const[X,Y]=Q[j];g.strokeStyle=ouro(.8*fim);g.lineWidth=1.3;g.beginPath();g.moveTo(x,y);g.lineTo(x+(X-x)*e,y+(Y-y)*e);g.stroke();if(e>.95){g.fillStyle=ouro(fim);g.beginPath();g.arc(X,Y,4,0,T);g.fill()}});
+    g.fillStyle=ouro(fim);g.beginPath();g.arc(x,y,7,0,T);g.fill();g.strokeStyle=ouro((1-e)*fim);g.beginPath();g.arc(x,y,7+e*50,0,T);g.stroke();
+    g.font='600 15px Archivo,sans-serif';g.fillStyle=`rgba(255,255,255,${fim})`;g.fillText('sua pergunta',lim(x+14,10,w-110),y-12)}};
+/* Rua à noite vista por um detector */
+C.rua=()=>{const r=sorte(21),pr=[];for(let x=0;x<1.3;){const l=.07+r()*.1;pr.push([x,l,.22+r()*.34,Array.from({length:40},()=>r()<.3)]);x+=l+.008}
+  const cs=[[.08,.1,1,'carro'],[.55,.075,1,'carro'],[.3,-.085,.72,'ônibus'],[.86,-.11,.72,'carro']];
+  const cx=(g,x,y,w,h,n)=>{const s=Math.min(18,w*.25);g.strokeStyle='#f3be7a';g.lineWidth=2;g.beginPath();[[x,y,1,1],[x+w,y,-1,1],[x,y+h,1,-1],[x+w,y+h,-1,-1]].forEach(([a,b,c,d])=>{g.moveTo(a+c*s,b);g.lineTo(a,b);g.lineTo(a,b+d*s)});g.stroke();g.font='600 14px Archivo,sans-serif';const l=g.measureText(n).width+14;g.fillStyle='#f3be7a';g.fillRect(x,y-25,l,21);g.fillStyle='#1b130a';g.fillText(n,x+7,y-10)};
+  return(g,w,h,t,p)=>{let G=g.createLinearGradient(0,0,0,h);G.addColorStop(0,'#0e0e13');G.addColorStop(.62,'#4a3422');G.addColorStop(.63,'#1a1a1f');G.addColorStop(1,'#0c0c0f');g.fillStyle=G;g.fillRect(0,0,w,h);
+    const H=h*.63;pr.forEach(([x,l,a,j])=>{const X=(x-p*.12)*w,A=a*h;g.fillStyle='#15151a';g.fillRect(X,H-A,l*w,A);const c=l*w/5,q=A/9;j.forEach((o,i)=>{if(o){g.fillStyle=ouro(.42);g.fillRect(X+c*(i%5)+c*.3,H-A+q*(1+(i/5|0))-q*.3,c*.4,q*.42)}})});
+    g.fillStyle='#77747e';for(let i=0;i<9;i++)g.fillRect(((i/8-t*.0+.0)*1.1-.05)*w,h*.8,w*.06,3);
+    [...cs].sort((a,b)=>a[2]-b[2]).forEach(([o,v,e,n])=>{const bus=n==='ônibus',L=w*(bus?.27:.23)*e,A=L*(bus?.42:.3),f=((o+t*v)%1.5+1.5)%1.5,X=f*w-w*.28,Y=e<1?h*.755:h*.93,d=v>0?1:-1;
+      g.save();g.translate(X+L/2,Y);g.scale(d,1);
+      let F=g.createLinearGradient(L/2,0,L*1.35,0);F.addColorStop(0,'rgba(255,226,180,.55)');F.addColorStop(1,'rgba(255,226,180,0)');g.fillStyle=F;g.beginPath();g.moveTo(L*.48,-A*.42);g.lineTo(L*1.35,-A*.75);g.lineTo(L*1.35,A*.12);g.lineTo(L*.48,-A*.28);g.fill();
+      g.fillStyle=e<1?'#55525d':'#6d6974';g.beginPath();if(bus)g.roundRect(-L/2,-A,L,A*.86,8);else{g.roundRect(-L/2,-A*.62,L,A*.48,9);g.moveTo(-L*.34,-A*.58);g.lineTo(-L*.2,-A);g.lineTo(L*.13,-A);g.lineTo(L*.3,-A*.58)}g.fill();
+      g.fillStyle='#24232a';if(bus)for(let i=0;i<6;i++)g.fillRect(-L*.45+i*L*.152,-A*.86,L*.125,A*.32);else{g.beginPath();g.moveTo(-L*.28,-A*.62);g.lineTo(-L*.18,-A*.92);g.lineTo(-L*.04,-A*.92);g.lineTo(-L*.04,-A*.62);g.moveTo(0,-A*.62);g.lineTo(0,-A*.92);g.lineTo(L*.11,-A*.92);g.lineTo(L*.23,-A*.62);g.fill()}
+      g.fillStyle='#08080a';[-.3,.3].forEach(k=>{g.beginPath();g.arc(k*L,-A*.1,A*(bus?.13:.18),0,T);g.fill()});g.fillStyle='#ffe9c6';g.fillRect(L*.46,-A*.45,L*.04,A*.14);g.fillStyle='#d8452c';g.fillRect(-L*.5,-A*.45,L*.03,A*.14);g.restore();
+      cx(g,X-8,Y-A-8,L+16,A+16,n)})}};
+/* Placa de circuito com pulsos */
+C.placa=()=>{const r=sorte(5),V=[];for(let l=0;l<4;l++)for(let i=0;i<9;i++){const o=(i-4)/9*.4,d=.05+Math.abs(i-4)*.028,k=o*(1.5+r()*.5),f=.42+r()*.4;V.push({l,pts:[[.2,o],[.2+.24-d,o],[.2+.24-d+Math.abs(k),o+k],[Math.max(f,.5)+.1,o+k]],v:.16+r()*.24,o:r(),pad:r()<.6})}
+  const gira=([x,y],l)=>l===0?[x,y]:l===1?[-x,y]:l===2?[y,x]:[y,-x];
+  return(g,w,h,t,p)=>{const s=Math.max(w,h)*.92*(1.12-p*.16);let G=g.createRadialGradient(w/2,h/2,20,w/2,h/2,s*.7);G.addColorStop(0,'#3a2b1e');G.addColorStop(1,'#0d0d11');g.fillStyle=G;g.fillRect(0,0,w,h);g.save();g.translate(w/2,h/2);g.rotate(-.18+p*.2);g.scale(s,s);
+    V.forEach(c=>{const P=c.pts.map(q=>gira(q,c.l));g.strokeStyle='#75593a';g.lineWidth=.0055;g.lineJoin='round';g.beginPath();P.forEach((q,i)=>i?g.lineTo(...q):g.moveTo(...q));g.stroke();
+      if(c.pad){g.fillStyle='#b98a55';g.beginPath();g.arc(...P[3],.013,0,T);g.fill();g.fillStyle='#0d0d11';g.beginPath();g.arc(...P[3],.006,0,T);g.fill()}
+      const S=P.slice(1).map((q,i)=>Math.hypot(q[0]-P[i][0],q[1]-P[i][1])),tot=S[0]+S[1]+S[2],em=d=>{for(let i=0;i<3;i++){if(d<=S[i]||i===2){const k=S[i]?lim(d/S[i]):0;return[P[i][0]+(P[i+1][0]-P[i][0])*k,P[i][1]+(P[i+1][1]-P[i][1])*k]}d-=S[i]}};
+      const u=((t*c.v+c.o)%1)*tot;for(let k=0;k<7;k++){const d=u-k*.011;if(d<0)break;g.fillStyle=`rgba(255,222,170,${1-k/7})`;g.beginPath();g.arc(...em(d),.0062-k*.0006,0,T);g.fill()}});
+    g.fillStyle='#1c1c22';g.strokeStyle='#8d6a40';g.lineWidth=.004;g.beginPath();g.roundRect(-.2,-.2,.4,.4,.018);g.fill();g.stroke();g.fillStyle='#25242b';g.fillRect(-.145,-.145,.29,.29);g.restore();
+    g.save();g.translate(w/2,h/2);g.rotate(-.18+p*.2);g.fillStyle=ouro(.75+.25*Math.sin(t*2));g.font=`800 ${s*.15}px Archivo,sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText('KA',0,s*.008);g.restore()}};
+/* Galeria de colunas com luz ao fundo */
+C.colunas=()=>(g,w,h,t,p)=>{g.fillStyle='#0b0b0e';g.fillRect(0,0,w,h);const vx=w*(w>860?.64:.5),vy=h*.4,F=h*.95,s=p*2.4+t*.05,R=sR=>{const G=g.createRadialGradient(vx,vy,0,vx,vy,sR);return G};
+    let G=R(Math.max(w,h)*.62);G.addColorStop(0,'#ffe3b5');G.addColorStop(.1,'#e9ac66');G.addColorStop(.35,'#6d4726');G.addColorStop(1,'rgba(11,11,14,0)');g.fillStyle=G;g.fillRect(0,0,w,h);
+    G=g.createLinearGradient(0,vy,0,h);G.addColorStop(0,'#f3c98f');G.addColorStop(.06,'#b77f49');G.addColorStop(.2,'#54371f');G.addColorStop(.5,'#1d1612');G.addColorStop(1,'#0c0c0f');g.fillStyle=G;g.beginPath();g.moveTo(vx,vy);g.lineTo(vx+w*2,vy+F*.6*2*w/F);g.lineTo(vx-w*2,vy+F*.6*2*w/F);g.fill();
+    for(let i=11;i>=0;i--){const z=.75+i*.62-(s%1)*.62;if(z<.42)continue;const k=1/z,a=lim((z-.42)*3),far=lim(z/7);
+      [-1,1].forEach(d=>{const X=vx+d*F*.62*k,L=F*.17*k,b=vy+F*.52*k,c=vy-F*.62*k,m=30+far*165;g.globalAlpha=a;
+        const q=g.createLinearGradient(X-L/2,0,X+L/2,0),A=`rgb(${m*1.12+52|0},${m*.82+34|0},${m*.55+22|0})`,B=`rgb(${m*.3+8|0},${m*.27+8|0},${m*.25+11|0})`;q.addColorStop(d<0?1:0,A);q.addColorStop(d<0?.55:.45,B);q.addColorStop(d<0?0:1,'#09090c');g.fillStyle=q;
+        g.fillRect(X-L/2,c,L,b-c);g.fillRect(X-L*.72,b-L*.26,L*1.44,L*.26);g.fillRect(X-L*.72,c,L*1.44,L*.3);
+        g.strokeStyle='rgba(0,0,0,.35)';g.lineWidth=L*.035;for(let n=1;n<6;n++){g.beginPath();g.moveTo(X-L/2+L*n/6,c+L*.3);g.lineTo(X-L/2+L*n/6,b-L*.26);g.stroke()}});g.globalAlpha=1}
+    for(let i=0;i<60;i++){const u=(i*.618+t*.012)%1,v=(i*.377-t*.02+9)%1;g.fillStyle=`rgba(255,220,165,${.12+.4*Math.abs(Math.sin(t+i))})`;g.fillRect(vx+(u-.5)*w*.8,vy+(v-.6)*h*.8,2,2)}};
+/* Cidade em lotes, varrida pelo mapeamento */
+C.lotes=()=>{const r=sorte(33),L=[];for(let a=-6;a<6;a++)for(let b=0;b<13;b++){if((a===2&&b%5===1)||(a===-3&&b===6))continue;const n=3+(r()*2|0);for(let i=0;i<n;i++)for(let j=0;j<2;j++){const x=a+.09+i*.82/n,z=b+.09+j*.41;L.push([x,z,.82/n-.018,.41-.018,r(),r()<.72])}}
+  return(g,w,h,t,p)=>{let G=g.createLinearGradient(0,0,0,h);G.addColorStop(0,'#0b0b0e');G.addColorStop(.24,'#3d2c1d');G.addColorStop(.3,'#17161a');G.addColorStop(1,'#0f0f13');g.fillStyle=G;g.fillRect(0,0,w,h);
+    const cz=p*2.4,ho=h*.2,F=h*.92,co=Math.cos(.24),se=Math.sin(.24),P=(x,z)=>{const X=x*co-(z-6)*se,Z=(z-6)*co+x*se+6-cz+1.7;return Z<.35?null:[w*.46+X*F*.95/Z,ho+F*1.35/Z,Z]};
+    const v=(t*2)%19-2;
+    L.forEach(([x,z,l,c,s,cad])=>{const q=[P(x,z),P(x+l,z),P(x+l,z+c),P(x,z+c)];if(q.some(e=>!e)||q[0][1]>h*1.5)return;const f=lim(1.25-q[0][2]/13),d=v-z,ac=d>0?Math.exp(-d*.11):0;
+      g.beginPath();q.forEach((e,i)=>i?g.lineTo(e[0],e[1]):g.moveTo(e[0],e[1]));g.closePath();g.fillStyle=cad&&ac>.02?`rgba(243,${180+s*24|0},${110+s*30|0},${ac*.85*f*(.5+s*.5)})`:`rgba(110,105,118,${(.3+s*.25)*f})`;g.fill();g.strokeStyle=cad?ouro((.38+ac*.6)*f):luz(.14*f);g.lineWidth=1;g.stroke()});
+    const a=P(-7,v),b=P(7,v);if(a&&b&&v>-1){g.strokeStyle='rgba(255,228,184,.9)';g.lineWidth=2;g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()}}};
+/* Torre 5G acendendo dispositivos */
+C.antena=()=>{const r=sorte(12),D=Array.from({length:130},()=>[r(),r(),r()]),E=Array.from({length:120},()=>[r(),r(),r()]);
+  return(g,w,h,t,p)=>{let G=g.createLinearGradient(0,0,0,h);G.addColorStop(0,'#0b0b10');G.addColorStop(.55,'#70492a');G.addColorStop(.62,'#1a1613');G.addColorStop(1,'#0b0b0e');g.fillStyle=G;g.fillRect(0,0,w,h);
+    E.forEach(([x,y,s])=>{g.fillStyle=luz(.15+.5*s*Math.abs(Math.sin(t*.6+s*9)));g.fillRect(x*w,y*h*.4,1.6,1.6)});
+    const X=w*(w>860?.7:.62),B=h*.72,A=h*.55,ty=B-A+p*h*.05;
+    [[.055,.008,'#33261c',.35],[.075,.006,'#201915',1.2],[.1,.0045,'#121115',2.4]].forEach(([a,f,c,o],i)=>{g.fillStyle=c;g.beginPath();g.moveTo(0,h);for(let x=0;x<=w+10;x+=10)g.lineTo(x,h*(.6+i*.055)-Math.sin(x*f*.55+o+p*(i+1)*.5)*h*a*.6-Math.sin(x*f*1.7+o)*h*.012);g.lineTo(w,h);g.fill()});
+    const V=h*.21,M=Math.max(w,h)*.8;for(let i=0;i<6;i++){const R=((t*V+i*M/6)%M),k=1-R/M;g.strokeStyle=ouro(.75*k*k);g.lineWidth=1+2*k;g.beginPath();g.arc(X,ty,R,0,T);g.stroke()}
+    D.forEach(([x,y,s])=>{const a=x*w,b=h*(.68+y*.3),d=Math.hypot(a-X,b-ty),q=(((t*V-d)%(M/6))+M/6)%(M/6),l=Math.exp(-q/(M*.05))*lim(1.4-d/M);g.fillStyle=ouro(.18+l*.82);g.beginPath();g.arc(a,b,1.6+s*1.6+l*3,0,T);g.fill()});
+    g.strokeStyle='#0a0a0c';g.lineWidth=5;const m=k=>A*.1*(1-k*.88);g.beginPath();[-1,1].forEach(d=>{g.moveTo(X+d*m(0),B);g.lineTo(X+d*m(1),ty)});g.stroke();g.lineWidth=2.4;g.beginPath();for(let i=0;i<11;i++){const a=i/11,b=(i+1)/11,ya=B-(B-ty)*a,yb=B-(B-ty)*b;g.moveTo(X-m(a),ya);g.lineTo(X+m(b),yb);g.moveTo(X+m(a),ya);g.lineTo(X-m(b),yb);g.moveTo(X-m(b),yb);g.lineTo(X+m(b),yb)}g.stroke();
+    g.fillStyle='#0a0a0c';[[-16,8],[8,8],[-4,8]].forEach(([a,l])=>g.fillRect(X+a,ty-4,l,34));g.fillRect(X-1.5,ty-34,3,34);const pi=.4+.6*Math.abs(Math.sin(t*2));g.fillStyle=`rgba(255,196,120,${pi})`;g.beginPath();g.arc(X,ty-36,5,0,T);g.fill()}};
+
+/* Poeira de luz na abertura */
+const po=$('#po');po.dataset.c='po';
+C.po=()=>{const r=sorte(3),D=Array.from({length:90},()=>[r(),r(),r(),r()]);return(g,w,h,t)=>{g.clearRect(0,0,w,h);D.forEach(([x,y,s,o])=>{const X=((x+t*.008*(1+s)+Math.sin(t*.3+o*9)*.01)%1)*w+rx*(s+.2)*34,Y=((y-t*.012*(1+s)+90)%1)*h+ry*(s+.2)*24;g.fillStyle=`rgba(255,214,160,${(.12+.55*s)*Math.abs(Math.sin(t*.5+o*12))})`;g.beginPath();g.arc(X,Y,.7+s*1.9,0,T);g.fill()})}};
+
+let rx=0,ry=0,mx=0,my=0;
+const cenas=$$('canvas[data-c]').map(c=>{const o={c,g:c.getContext('2d'),f:C[c.dataset.c](),w:0,h:0,v:false,p:null,cx:c.parentElement};
+  const mede=()=>{const d=Math.min(devicePixelRatio||1,1.6);o.w=o.cx.clientWidth;o.h=o.cx.clientHeight;if(!o.w)return;c.width=o.w*d;c.height=o.h*d;o.g.setTransform(d,0,0,d,0,0);o.f(o.g,o.w,o.h,2,o.p??.5)};
+  new ResizeObserver(mede).observe(o.cx);new IntersectionObserver(e=>{o.v=e[0].isIntersecting},{rootMargin:'60px'}).observe(o.cx);return o});
+
+/* ---------- Movimento ligado à rolagem ---------- */
+const foto=$('#foto'),ht=$('#ht'),fx=$('#fx'),jan=$('.jan'),topo=$('#top'),barra=$('#barra'),cont=$('#contato'),alvo=$('#alvo');
+let sy=scrollY;
+const quadro=ms=>{const t=ms/1000+2,H=innerHeight;sy+=(scrollY-sy)*.1;rx+=(mx-rx)*.06;ry+=(my-ry)*.06;
+  if(sy<H*1.3){const k=lim(sy/H),gr=innerWidth>860;foto.style.transform=`translate(${-rx*14}px,${gr?-ry*8+k*40:0}px) scale(${1+k*.14})`;foto.style.opacity=1-k*.75;if(gr){ht.style.transform=`translateY(${-k*150}px)`;ht.style.opacity=1-k*1.3}alvo.style.setProperty('--dx',rx*10+'px');alvo.style.setProperty('--dy',ry*10+'px')}
+  cenas.forEach(o=>{if(!o.v||!o.w)return;const r=o.cx.getBoundingClientRect(),q=lim((H-r.top)/(H+r.height));o.p=o.p===null?q:o.p+(q-o.p)*.09;o.f(o.g,o.w,o.h,t,o.p)});
+  let r=fx.parentElement.getBoundingClientRect();if(r.top<H&&r.bottom>0)fx.style.transform=`translateX(${-lim((H-r.top)/(H+r.height))*Math.max(0,fx.scrollWidth-innerWidth)}px)`;
+  r=jan.getBoundingClientRect();if(r.top<H&&r.bottom>0){const q=lim((H-r.top)/(H+r.height));jan.style.setProperty('--ry',-34+q*30+'deg');jan.style.setProperty('--rx',15-q*13+'deg');jan.style.setProperty('--z','')}
+  requestAnimationFrame(quadro)};
+if(!calmo){requestAnimationFrame(quadro);addEventListener('pointermove',e=>{if(e.pointerType!=='touch'){mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1}},{passive:true})}
+
+const links=$$('#menu a'),alvos=links.map(a=>$(a.getAttribute('href')));
+const rola=()=>{const H=innerHeight;topo.classList.toggle('f',scrollY>40);barra.classList.toggle('v',scrollY>H*.8&&cont.getBoundingClientRect().top>H*.75);
+  let n=-1;alvos.forEach((s,i)=>{if(s.getBoundingClientRect().top<H*.45)n=i});links.forEach((a,i)=>{a.classList.toggle('on',i===n);i===n?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})};
+addEventListener('scroll',rola,{passive:true});rola();
+const mb=$('#mb'),menu=a=>{topo.classList.toggle('ab',a);mb.setAttribute('aria-expanded',a);mb.textContent=a?'Fechar':'Menu'};
+mb.addEventListener('click',()=>menu(!topo.classList.contains('ab')));links.forEach(a=>a.addEventListener('click',()=>menu(false)));addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+
+const ve=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');ve.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(e=>{const i=[...e.parentElement.children].filter(x=>x.classList.contains('rv')).indexOf(e);e.style.transitionDelay=i*.09+'s';ve.observe(e)});
+/* o recorte inicial não atrapalha a detecção: observa o bloco inteiro */
+$$('.q').forEach(q=>new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){q.classList.add('v');o.disconnect()}},{threshold:.2}).observe(q.parentElement));
+
+/* ---------- Demonstração ---------- */
+const casos=[
+ ['Agente de atendimento','politica-de-trocas.pdf, página 3','Cliente comprou há 12 dias','Resposta bate com a fonte','Você tem até 30 dias para trocar, então ainda restam 18.'],
+ ['Agente de reuniões','reuniao-equipe.mp4, minuto 12','Você é do time de vendas','Resposta bate com a transcrição','O lançamento ficou para maio. Vendas prepara o material até abril.'],
+ ['Agente de relatórios','vendas-junho.pdf, página 2','Antes, você viu maio: 380 pedidos','Conta refeita e confirmada','Foram 418 pedidos em junho, 38 a mais que em maio.']];
+const pipe=$('#pipe'),et=$$('li',pipe),rp=$('#rp'),rt=$('p',rp),bts=$$('#abas button');let vez=0;
+const espera=ms=>new Promise(r=>setTimeout(r,ms));
+const roda=async n=>{const eu=++vez,c=casos[n];bts.forEach((b,i)=>b.setAttribute('aria-pressed',i===n));et.forEach((e,i)=>$('span',e).textContent=c[i]);
+  if(calmo){rt.textContent=c[4];return}
+  et.forEach(e=>e.classList.add('off'));rp.classList.add('off');pipe.style.setProperty('--p',0);
+  for(let i=0;i<4;i++){await espera(i?700:250);if(eu!==vez)return;
+    if(i===3){rp.classList.remove('off');const p=c[4].split(' ');for(let k=1;k<=p.length;k++){rt.textContent=p.slice(0,k).join(' ');await espera(75);if(eu!==vez)return}await espera(350);if(eu!==vez)return}
+    pipe.style.setProperty('--p',i/3);et[i].classList.remove('off')}};
+bts.forEach((b,i)=>b.addEventListener('click',()=>roda(i)));
+if(!calmo){const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){o.disconnect();if(!vez)roda(0)}},{threshold:.3});o.observe($('#pn'))}
+}
+</script>
+</body>
+</html>
